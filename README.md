@@ -1,5 +1,7 @@
 # LoLSkin.info MCP Server
 
+[![kknaga/lolskin-mcp MCP server](https://glama.ai/mcp/servers/kknaga/lolskin-mcp/badges/score.svg)](https://glama.ai/mcp/servers/kknaga/lolskin-mcp)
+
 Public, free, read-only Model Context Protocol (MCP) server for [LoLSkin.info](https://lolskin.info/en-us). Search and inspect League of Legends, Teamfight Tactics (TFT), Wild Rift, and Riftbound TCG assets, with direct links back to lolskin.info for interactive 3D viewing, splash art, spotlight videos, and voiceovers.
 
 - **Remote endpoint (Streamable HTTP, no auth):** `https://lolskin.info/api/mcp`
@@ -10,7 +12,7 @@ Public, free, read-only Model Context Protocol (MCP) server for [LoLSkin.info](h
 
 No API key, account, or login is required. The server is read-only: it cannot access Riot accounts or make purchases.
 
-This repository is the public companion for the hosted remote server. It contains the registry metadata (`server.json`), a client config (`mcp.json`), and the agent skill in `skills/lolskin-explorer/SKILL.md`. There is nothing to install or run locally; clients connect to the remote endpoint above.
+This repository is the public companion for the hosted remote server. It contains the registry metadata (`server.json`), a client config (`mcp.json`), and the agent skill in `skills/lolskin-explorer/SKILL.md`. Clients connect to the remote endpoint above; the included `Dockerfile` runs an `mcp-remote` stdio proxy to it for local clients and registries.
 
 ## Tools
 
