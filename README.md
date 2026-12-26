@@ -130,6 +130,10 @@ Add to `.agents/mcp_config.json` in your workspace, or `~/.gemini/config/mcp_con
 - Terms of service: https://lolskin.info/en-us/tos
 - Support: admin@lolskin.info
 
+## License
+
+MIT — see [LICENSE](LICENSE).
+
 ## Legal
 
 LoLSkin.info isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. Riot Games and all associated properties are trademarks or registered trademarks of Riot Games, Inc.
